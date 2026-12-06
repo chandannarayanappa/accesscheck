@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "errors": 5,
+    "review": 1,
+    "elements": 12
+  },
+  "findings": [
+    {
+      "rule": "document-lang",
+      "line": 2,
+      "element": "html",
+      "severity": "error",
+      "message": "Declare the document language on the html element."
+    },
+    {
+      "rule": "image-alt",
+      "line": 6,
+      "element": "img",
+      "severity": "error",
+      "message": "Provide an alt attribute; use empty alt only for decorative images."
+    },
+    {
+      "rule": "heading-order",
+      "line": 7,
+      "element": "h3",
+      "severity": "review",
+      "message": "Review skipped heading levels and document structure."
+    },
+    {
+      "rule": "form-label",
+      "line": 8,
+      "element": "input",
+      "severity": "error",
+      "message": "Provide an associated label or accessible name; placeholder alone is insufficient."
+    },
+    {
+      "rule": "control-name",
+      "line": 9,
+      "element": "button",
+      "severity": "error",
+      "message": "Provide an accessible name for this interactive element."
+    },
+    {
+      "rule": "iframe-title",
+      "line": 11,
+      "element": "iframe",
+      "severity": "error",
+      "message": "Provide a descriptive iframe title or accessible name."
+    }
+  ],
+  "limitations": "Static source triage only: does not evaluate rendered CSS, JavaScript, keyboard behavior, contrast, or complete accessible-name computation. Manual review required."
+}
